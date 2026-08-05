@@ -2,9 +2,9 @@
 
 ## How it works
 
-The script emulates Rovio's original activation server and redirects any traffic from Rovio's servers[^1] to the host machine[^2].
+This script recreates Rovio's original activation server response and redirects traffic for the legacy endpoints[^1] to the host machine[^2].
 
-When the script receives a request, it always returns that the key is valid. That tricks the game into activating.
+While reverse engineering the games, we found that the original activation endpoint always returned a successful activation status. This server reproduces that behavior for legacy copies of the games; it does not distribute any game files or license keys.
 
 - [Latest x64 Download](https://github.com/nikolan123/rovio-drm-servers/releases/download/nightly/Rovio.CAS-win-x64.exe)
 - [Latest x86 Download](https://github.com/nikolan123/rovio-drm-servers/releases/download/nightly/Rovio.CAS-win-x86.exe)
@@ -71,6 +71,8 @@ In Classic, Star Wars, and Star Wars II, you can redeem codes for prizes. While 
 - `HASBROCODEB` → `hasbro-toy-codes-11` — awards 300 credits.
 
 </details>
+
+## :3
 
 > [!NOTE]
 > The EXE files are built using PyInstaller
